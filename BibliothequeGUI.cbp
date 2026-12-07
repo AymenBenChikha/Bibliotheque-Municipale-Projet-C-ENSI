@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="BibliothequeGUI" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/BibliothequeGUI" prefix_auto="1" extension_auto="1" />
+				<Option working_dir="." />
+				<Option object_output="obj/DebugGUI/" />
+				<Option type="0" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+					<Add option="-O0" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/BibliothequeGUI" prefix_auto="1" extension_auto="1" />
+				<Option working_dir="." />
+				<Option object_output="obj/ReleaseGUI/" />
+				<Option type="0" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-Wextra" />
+			<Add option="-std=c99" />
+			<Add directory="include" />
+		</Compiler>
+		<Unit filename="gui/gui_win32.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="include/adherent.h" />
+		<Unit filename="include/annulation.h" />
+		<Unit filename="include/catalogue.h" />
+		<Unit filename="include/console.h" />
+		<Unit filename="include/date.h" />
+		<Unit filename="include/emprunt.h" />
+		<Unit filename="include/erreurs.h" />
+		<Unit filename="include/evaluation.h" />
+		<Unit filename="include/fidelite.h" />
+		<Unit filename="include/historique.h" />
+		<Unit filename="include/listenoire.h" />
+		<Unit filename="include/penalites.h" />
+		<Unit filename="include/persistance.h" />
+		<Unit filename="include/recommandation.h" />
+		<Unit filename="include/reservation.h" />
+		<Unit filename="include/saisie.h" />
+		<Unit filename="include/statistiques.h" />
+		<Unit filename="include/types.h" />
+		<Unit filename="src/adherent.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/annulation.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/catalogue.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/console.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/date.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/emprunt.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/erreurs.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/evaluation.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/fidelite.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/historique.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/listenoire.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/penalites.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/persistance.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/recommandation.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/reservation.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/saisie.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/statistiques.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Linker>
+			<Add library="comctl32" />
+		</Linker>
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>

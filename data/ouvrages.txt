@@ -1,0 +1,15 @@
+9782000000013;Les Misérables;Victor Hugo;Éditions du Domaine Public;1862;Roman;3
+9782000000020;Le Comte de Monte-Cristo;Alexandre Dumas;Éditions du Domaine Public;1844;Roman;1
+9782000000037;Germinal;Émile Zola;Éditions du Domaine Public;1885;Roman;0
+9782000000044;Vingt mille lieues sous les mers;Jules Verne;Éditions du Domaine Public;1870;Roman;1
+9782000000051;Les Fleurs du mal;Charles Baudelaire;Éditions du Domaine Public;1857;Poésie;0
+9782000000068;La Science et l'Hypothèse;Henri Poincaré;Éditions du Domaine Public;1902;Sciences;0
+9782000000075;Introduction à l'étude de la médecine expérimentale;Claude Bernard;Éditions du Domaine Public;1865;Sciences;0
+9782000000082;Le Petit Chose;Alphonse Daudet;Éditions du Domaine Public;1868;Jeunesse;1
+9782000000099;Les Contes de Perrault;Charles Perrault;Éditions du Domaine Public;1697;Jeunesse;0
+9789938000016;Le Langage C pas à pas;Sami Ben Amor;Éditions Carthage;2019;Informatique;5
+9789938000023;Algorithmes et structures de données;Leïla Trabelsi;Éditions Carthage;2021;Informatique;2
+9789938000030;Réseaux pour débutants;Karim Jaziri;Éditions Carthage;2020;Informatique;0
+9789938000047;Histoire de Carthage;Mounir Gharbi;Éditions Méditerranée;2015;Histoire;2
+9789938000054;La Tunisie antique;Hela Mansouri;Éditions Méditerranée;2012;Histoire;0
+9789938000061;Contes du jasmin;Amel Bouzid;Éditions Méditerranée;2018;Jeunesse;2
