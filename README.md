@@ -34,14 +34,20 @@ make valgrind   # lance sous valgrind
 make clean
 ```
 
-**Versions Windows depuis Linux** (MinGW, à tester avec Wine) :
+Sous Windows, `make` et `make run` fonctionnent avec GNU Make et GCC MinGW-w64 ; le binaire
+est alors `bin/bibliotheque.exe`.
+`make valgrind` nécessite Linux ou WSL avec Valgrind installé ; Valgrind ne s'exécute pas sur
+un binaire Windows natif.
+
+**Versions Windows** (MinGW ; depuis Linux, lancer avec Wine) :
 
 ```
 make exe        # bin/Bibliotheque.exe     : application console  ->  wine bin/Bibliotheque.exe
 make gui        # bin/BibliothequeGUI.exe  : interface graphique  ->  wine bin/BibliothequeGUI.exe
 ```
 
-Sous Windows, l'interface graphique se compile en ouvrant `BibliothequeGUI.cbp` dans Code::Blocks.
+Sous Windows, l'interface graphique peut aussi se compiler avec `make gui` ou en ouvrant
+`BibliothequeGUI.cbp` dans Code::Blocks.
 
 Le programme doit toujours être lancé depuis la racine du projet (les chemins `data/...` sont relatifs).
 
